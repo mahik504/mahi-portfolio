@@ -1,6 +1,13 @@
 # CODEX_PROMPTS_FOR_MAHI.md — Using Codex CLI / ChatGPT Plus Alongside Antigravity
 
-You have **Codex CLI (`codex-cli 0.142.2`, logged into ChatGPT Plus)** ready right in your terminal, AND Antigravity can also call `codex exec` directly when delegated!
+You have **Codex CLI** (`AppData\Local\Programs\OpenAI\Codex\bin\codex.exe`) installed alongside Antigravity!
+
+> **One-Time Fix Observed During Setup:** Our smoke test hit `401 token_expired` + `"The 'gpt-5.6-luna' model requires a newer version of Codex"`. Before running your first Codex task, run these two commands once in terminal:
+> ```powershell
+> codex update
+> codex login
+> ```
+> *(Also on Windows PowerShell, pipe prompts with `"..." | codex exec -` or pass `< NUL` in `cmd` so Codex doesn't wait on stdin.)*
 
 **Golden Rule:** Never have Antigravity and Codex edit the **same files** simultaneously. Let **Antigravity (Hydrogen)** lead layout, visual design, golden stills, CSS, and artwork integration; let **Codex** lead independent audits, GSAP state-machine JS, unit tests, asset verification scripts, and Playwright/Axe regression QA!
 

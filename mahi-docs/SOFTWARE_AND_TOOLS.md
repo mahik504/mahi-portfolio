@@ -7,7 +7,7 @@ Zero additional paid tools (`₹0` extra budget). Here is the verified status of
 ### Engineering & Dual-Agent Stack
 - **Node.js `v24.19.0` & npm `11.17.0`** — Installed & verified.
 - **Git & GitHub CLI (`gh`)** — Logged in as `mahik504` with `repo`, `workflow`, `user`, `read:org`, `gist`.
-- **Codex CLI (`codex-cli 0.142.2`)** — Authenticated via ChatGPT Plus (`Logged in using ChatGPT`). Ready for `codex exec`.
+- **Codex CLI (`codex-cli 0.142.2`)** — Installed on PATH (`AppData\Local\Programs\OpenAI\Codex\bin\codex.exe`). *Note from live smoke test:* current OAuth token expired (`401 token_expired`) and configured model (`gpt-5.6-luna`) asked for a newer Codex CLI version — run `codex update` then `codex login` once before running `codex exec`.
 - **Orchestra Workflow (`orchestra` + `v5.5.0` skills)** — Installed in `C:\Users\Asus\.gemini\config\skills\` (`ow-reference-forensics`, `ow-site-recon`, `taste-design`, `ow-golden-still`, `build-awwwards-quality-sites`, `ow-motion-engineering`, `gsap-core`, `gsap-timeline`, `gsap-scrolltrigger`, `gsap-performance`, `impeccable`, `unslop`, `ow-qa`, `humanizer`).
 - **Node Project SDK (`C:\Users\Asus\Projects\mahi-portfolio\node_modules\`)**:
   - `vite` (`6.4.6`)
