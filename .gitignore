@@ -1,0 +1,31 @@
+# Dependencies & build
+node_modules/
+dist/
+.vite/
+
+# Local Python venv & caches
+.venv/
+__pycache__/
+*.pyc
+
+# Reference & raw source archives (NEVER deploy or commit third-party source)
+reference/
+portfolio-inputs/raw-private/
+*.kra~
+*.kra-autosave*
+
+# Test & QA outputs
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+.orchestra/
+
+# OS & editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.env
+.env.*
+!.env.example

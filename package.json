@@ -1,0 +1,29 @@
+{
+  "name": "mahi-portfolio",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Mahaveer Singh Gehlot (Mahi) — The Orbital Observatory Personal Portfolio (SDE/SDK foundation; site build awaits Phase 0 & Phase 1 approval gates)",
+  "type": "module",
+  "scripts": {
+    "assets:inspect": "node scripts/inspect_assets.mjs",
+    "audit:colors": "node scripts/audit_colors.mjs",
+    "test:unit": "vitest run",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "@fontsource/caveat": "^5.2.5",
+    "@fontsource/noto-serif-jp": "^5.2.5",
+    "@fontsource/space-mono": "^5.2.5",
+    "gsap": "^3.13.0",
+    "perfect-freehand": "^1.2.2",
+    "roughjs": "^4.6.6"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.10.2",
+    "@playwright/test": "^1.52.0",
+    "sharp": "^0.34.1",
+    "svgo": "^3.3.2",
+    "vite": "^6.3.5",
+    "vitest": "^3.1.3"
+  }
+}
