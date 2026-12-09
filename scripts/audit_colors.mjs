@@ -20,7 +20,7 @@ async function collectFiles(dir) {
     return out;
   }
   for (const e of entries) {
-    if (['node_modules', 'dist', 'reference', '.git', '.venv', 'agent-docs', 'mahi-docs'].includes(e.name)) continue;
+    if (['node_modules', 'dist', 'reference', '.git', '.venv', 'agent-docs', 'mahi-docs', 'portfolio-inputs'].includes(e.name)) continue;
     const p = path.join(dir, e.name);
     if (e.isDirectory()) out.push(...(await collectFiles(p)));
     else if (/\.(css|js|mjs|html|svg)$/i.test(e.name)) out.push(p);
