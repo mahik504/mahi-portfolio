@@ -6,52 +6,46 @@
 ---
 
 ## 1. Identity & Sidebar Copy
-- **Full Name:** Mahaveer Singh Gehlot *(Verified from GitHub)*
-- **Sidebar Display Name (2 lines like `"Mahaveer / Gehlot."` or `"Mahi / Gehlot."`):** `[[TODO: pick exact display preference]]`
-- **Footer Signature Name (e.g., `"Mahi"` or `"Mahaveer"` + optional Hindi/Devanagari touch like `महावीर`?):** `[[TODO: yes/no & exact text]]`
-- **Hero Tagline (pick one or write your own):**
-  - Option A: `"I build systems that think, explain, and create."`
-  - Option B: `"I build ML pipelines I can defend line by line — and interfaces that make them usable."`
-  - Option C: `[[TODO: write custom 1-liner]]`
+- **Full Name:** Mahaveer Singh Gehlot *(Verified from GitHub; ALWAYS show full name or stylized lockup `Mahaveer Singh / Gehlot.` cleanly — never drop "Singh")*
+- **Nickname / Display Signature Lockup:** **`Mahi`** — display in an iconic aesthetic display serif / bespoke brush-script signature lockup in Footer (`Mahi` alongside subtle stylized monogram/script), optional hero badge / About header flourish!
+- **Hero Tagline:** `"I build systems that think, explain, and create."`
 - **Education Line:** B.Tech CSE (AI & Data Science), MIT World Peace University (MIT-WPU), Pune
-  - **Current Year / Semester & Graduation Year (e.g. `2024–2028` or `3rd Year`):** `[[TODO: confirm]]`
-- **Sidebar 3 Compact Facts (edit wording if desired):**
-  1. `@MIT-WPU` — `B.Tech CSE · AI & Data Science`
-  2. `@CSI MIT-WPU` — `Technical Member` *(Confirm exact role/dates & whether to mention Techno Fest 2026: `[[TODO]]`)*
-  3. `OPEN SOURCE` — `Explainable ML & Agent Tooling`
-- **Internship / Availability Status (for Recruiter Mode & Avatar Bubble):** `[[TODO: e.g., "open to 2027 AI/ML & Systems internships" or current focus]]`
+- **Sidebar 3 Compact Facts (MUST have crisp letter-spacing, light/medium monospaced weight `500–600`, clean space after `@` so letters NEVER blur together):**
+  1. `@ MIT-WPU` — `B.Tech CSE · AI & Data Science`
+  2. `@ CSI MIT-WPU` — `Technical Member`
+  3. `OPEN SOURCE` — `Explainable ML & Agent Infra`
+- **Availability / Focus Status (for Recruiter Mode & Avatar Bubble):** Verified live focus on explainable ML, agent control planes, multi-provider inference routing, and open-source developer tools (`[[TODO: confirm specific internship graduation window]]`)
 
 ---
 
 ## 2. Public Links & Files to Confirm
-- **Email:** `gehlot.mahisingh2006.102@gmail.com` *(Verified from GitHub — confirm keep public: `[[YES / CHANGE]]`)*
+- **Email:** `gehlot.mahisingh2006.102@gmail.com` *(Verified public from GitHub)*
 - **GitHub:** `https://github.com/mahik504` *(Verified)*
-- **LinkedIn:** `https://www.linkedin.com/in/mahaveer-singh-gehlot` *(Verified — confirm active)*
-- **X (Twitter):** `https://x.com/mahik504` *(Confirm include? `[[YES / NO]]`)*
-- **Instagram:** `https://www.instagram.com/__mahii._5/` *(Confirm include on professional portfolio? `[[YES / NO]]`)*
-- **Spotify / Coding Playlist URL (for Footer `"made with ♥, this playlist..."` & About):** `[[TODO: paste URL or omit]]`
-- **Resume PDF:** Drop latest file at `portfolio-inputs/identity/resume.pdf` -> `[[TODO]]`
-- **Custom Domain (optional):** `[[TODO: e.g. mahigehlot.dev or deploy on Vercel free subdomain first]]`
+- **LinkedIn:** `https://www.linkedin.com/in/mahaveer-singh-gehlot` *(Verified)*
+- **X (Twitter):** `https://x.com/mahik504` *(Verified)*
+- **Instagram:** `https://www.instagram.com/__mahii._5/` *(Included per owner request)*
+- **Spotify Playlists (Verified titles & links for Footer `"made with ♥, ..."` & About):**
+  1. **`In Love 🤌🏻💗`** — `https://open.spotify.com/playlist/6xlec9SO8IscuNYJNLJuqF`
+  2. **`Just Me 😮‍💨🫶🏻`** — `https://open.spotify.com/playlist/00ROXXH5UQeUfrjA04bcLc`
+- **Personal Photos Staged (`portfolio-inputs/`):**
+  - Sharp Portraits: `portfolio-inputs/identity/portrait-main.jpg` *(dusk city skyline, black tee, watch)*, `portfolio-inputs/identity/portrait-evening-shirt.jpg` *(warm evening, open-collar black shirt)*, `portfolio-inputs/identity/portrait-mirror-brown.jpg` *(brown overshirt)*
+  - Lifestyle / About Polaroids: `portfolio-inputs/personal-photos/mountain-ridge-action.jpg`, `snow-peaks-goggles-bw.jpg`, `waterfall-bw.jpg`, `skyline-motion-blur.jpg`, `night-skyline-bridge-bw.jpg`
+- **Resume PDF:** Drop latest file at `portfolio-inputs/identity/resume.pdf` -> `[[TODO: upload PDF when ready]]`
 
 ---
 
 ## 3. Character & Visual Preferences (CRITICAL — Read Before Drawing!)
 - **Primary Colour:** `#810036` (Deep Wine / Magenta — confirmed!)
-- **Explorer Character Appearance:**
-  - *We checked `source-photo.jpg` on your GitHub, which is dark/motion-blurred at night.* Please drop 1–2 **sharp, clear photos** of yourself into `portfolio-inputs/identity/` OR describe your exact look here:
-  - Hair style: `[[TODO]]`
-  - Glasses? `[[YES / NO]]`
-  - Beard / clean-shaven? `[[TODO]]`
-  - Signature outfit for your explorer (e.g., relaxed hoodie/overshirt, jacket, tee, sneakers — no invented backpack unless you want one!): `[[TODO]]`
-- **Footer Companion Choice:**
-  - Option A: **Mini Mars/AstroVerse Rover** with tiny antenna & camera eye *(fits Orbital Observatory!)*
-  - Option B: **Sketchbook Platform Cat** wearing tiny headphones / floating beside a star chart
-  - Option C: **Tiny Orbiting Research Satellite / Drone**
-  - Choice: `[[TODO: A, B, or C]]`
-- **Mission Pass Ticket Copy Preference:**
-  - `FROM:` `PUNE` *(or `EARTH` / `HOME`)* -> `TO:` `ORBIT` *(or `WORK` / `PLAY`)* — `[[TODO: pick preference]]`
-  - Bottom handwritten note on ticket: e.g., `"mahi's 2026-7 field log"` — `[[TODO]]`
-  - Ticket code: `OBS-01` or `MISSION-01` — `[[TODO]]`
+- **Illustration Style Lock (IMPORTANT):** **Strict minimalist flat-fill hand-drawn doodle style** — thick expressive pen contours, **SOLID `#810036` filled dark hair**, simplified charismatic facial expression (NO semi-realistic cross-hatched manga portraits!), clean white `#FFFFFF` opaque body fills.
+- **Explorer Character Appearance (Verified from Mahi's Photos):**
+  - Messy wavy/textured black hair (`portrait-main.jpg` silhouette, rendered as SOLID `#810036` ink mass in doodle form!)
+  - Minimal clean expressive face (no unrequested prescription glasses; clean relaxed open-collar overshirt / streetwear tee or dark jacket matching his real wardrobe)
+- **Footer Companion Choice (CONFIRMED):**
+  - **Animated Mini Mars / Orbital Rover (`companion-rover`)**: Drives continuously across the FULL footer width (`100%`) along a dashed ground line -> hits a crater/rock obstacle mid-way with comic `"!?"` spark + suspension hop -> recovers smoothly -> zooms off the right edge and wraps cleanly from the left edge! Clicking pops witty status bubbles.
+- **Mission Pass Ticket Copy (CONFIRMED):**
+  - **Code:** **`MISSION 007`** · **`AGENT 007`** (replace `"MISSION 001"` everywhere!)
+  - `FROM:` `PUNE` -> `TO:` `ORBIT`
+  - Bottom handwritten note: e.g. `"mahi's 2026-7 field log"` (clean calligraphic margin note)
 
 ---
 
@@ -76,21 +70,17 @@
 - **Safe public framing:** Focus on multi-provider OmniRoute failover & priority routing architecture? `[[YES / notes]]`
 
 ### Secondary / Play-Page Projects
-Confirm which of these appear in `/play.html`:
-- [ ] **Code&Paint** (`v5.0.0`)
-- [ ] **Code&Colors** (`v1.0.0`, live `https://code-colors.vercel.app`)
-- [ ] **LYRA** (Prototype 1 local operator — confirm public ok? `[[YES / NO]]`)
-- [ ] **AirLens** (College AQI Python visualization — confirm include? `[[YES / NO]]`)
-- [ ] **TTB Agro** / **Evocentric** (Exclude or include with role? `[[TODO]]`)
+- **`Code&Colors` ONLY** (`v1.0.0`, live `https://code-colors.vercel.app`) — Remove duplicate `Code&Paint` and remove `"Experiments in Code & Pigment"` generic subtitle.
+- **`Play / Lab Features`:** Interactive `perfect-freehand` pad with **`IDEAS`** (4–6 traceable space/doodle templates), deterministic **Likeness Score Checker**, and **`SAVE PNG`** download button.
+- Include verified creative/systems experiments (`Code&Colors`, `LYRA`, `AirLens`) only cleanly framed with real facts.
 
 ---
 
 ## 5. About Page & Personal Voice
-- **What hooked you on AI, astronomy/explainability, and systems?** (2–3 natural sentences in your own words): `[[TODO]]`
-- **5 small interests for the About icon row** *(replacing Elaine's Spotify / Beli-Strava / Gym / Photography / Art)* — e.g.:
-  1. Listening (`Spotify` / music) -> `[[TODO: confirm or change]]`
-  2. Coding / Tinkering late after 1 AM (`GitHub` / `Orbit log`) -> `[[TODO]]`
-  3. Astronomy / Space / Sci-Fi (`AstroVerse` / stargazing) -> `[[TODO]]`
-  4. Films / Photography / Gaming / Fitness -> `[[TODO: pick your real 4th & 5th]]`
-  5. Creative coding / Generative art (`Code&Colors`) -> `[[TODO]]`
-- **Personal Quote / Why "The Orbital Observatory"?** *(For `/about-the-orbit.html`)*: `[[TODO: 3-4 bullets about why space, telescopes, late-night Pune sky, and explainable systems fit you]]`
+- **Tone & Voice:** Poetic, grounded, modern Gen-Z sharp, relentlessly curious and unapologetically ambitious (*"built different / Spartan discipline — quiet execution over loud hype"*) while staying authentic, human, and technically credible for hiring engineering teams. Add subtle curated quotes in muted `#6E5660` / `#221319` typography ONLY where spacing allows clean breathing room.
+- **Confirmed Hobbies & Personal Traits (for 4-Page Interactive Sketchbook + About Icons + Easter Eggs):**
+  1. **Coding & Systems** (1 AM debugging, agent architecture, ML pipelines)
+  2. **Gaming & Competitive Focus** (strategy, high-stakes velocity)
+  3. **Gym & Sports** (physical discipline & relentless drive)
+  4. **Late-Night Riding & Photography** (skyline rides, monochrome contrast, field captures)
+  5. **Writing & Stargazing** (poetic logs, orbital curiosity, `In Love 🤌🏻💗` / `Just Me 😮‍💨🫶🏻` playlists)

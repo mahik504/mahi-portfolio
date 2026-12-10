@@ -4,16 +4,17 @@
 
 ---
 
-## 1. Visual Style Lock (Never Deviate!)
-Every drawing across the entire portfolio MUST follow these 6 rules so nothing looks like mismatched AI clipart:
-1. **Single-Ink Fountain-Pen Linework:** Every hero/sidebar/about/doodle illustration uses **pure black `#000000` pen strokes on pure `#FFFFFF` background** during generation/drawing, then gets batch-tinted into exact transparent **`#810036`** using `py -3 scripts/tint_lineart.py`! *(Exception: Footer scenes sit directly on dark `#560024` burgundy, so footer ink is pure crisp `#FFFFFF`!)*
-2. **Exact Pen Weight & Shading:** Clean monoline rounded fountain-pen strokes (~`7–9px` outer silhouettes, `3–5px` interior details on `4000×3000` canvas) with **sparse 45-degree ink hatching** only along edges/undersides. Zero gradients, zero glowing neon, zero photorealism, zero 3D renders.
-3. **Generous Calm Negative Space:** Leave `40–60%` open white space on hero scenes so the illustration breathes and caption boxes sit cleanly without colliding with lines.
-4. **Zero Embedded AI Text:** NEVER let an image generator spell words on signs, tickets, or arrows (except if you handwrite your own `click-to-launch.png` or typeset vector SVGs in Inkscape!). Keep text live in HTML/CSS/SVG.
-5. **Character First (One Consistent Explorer):** Generate/draw your **Explorer Character Turnaround Sheet** FIRST from your real photo, approve it, and use it as the visual reference for EVERY pose (`avatar`, `standing`, `shadow`, `seated`, `5-frame walk`, `peeking`).
-6. **Layered Separation (Never Flatten Parallax!):**
-   - `observatory-platform-bg.png` (`4000×3000`): Foreground observatory gantry/railing/column OPAQUE, sky & dock bay **TRANSPARENT** so the shuttle can glide **BEHIND** the pillar (`z-index: 1` behind `z-index: 2`)!
-   - `observation-bay-bg.png` (`4000×3000`): Walls, console, seat, rails OPAQUE; viewport **windows cut out TRANSPARENT** so `orbit-strip.webp` scrolls continuously behind the glass!
+## 1. Visual Style Lock (CRITICAL — True Doodle Ink vs Semi-Realistic Manga!)
+> **Lesson from v2 inspection:** Do **NOT** generate detailed semi-realistic anatomical portraits, fine cheek cross-hatching, or thin wireframes on blank white rectangles. Our reference shines because every character, prop, and backdrop uses **bold, warm, whimsical flat-fill doodle ink**!
+
+Every drawing across the entire portfolio MUST follow these 7 rules:
+1. **Single-Ink Doodle Linework + Solid Ink Fills:** Every light-panel illustration uses **pure black `#000000` outer contours + SOLID `#000000` hair/shadow accent fills on `#FFFFFF`** during generation, then gets batch-tinted into exact transparent **`#810036`** using `py -3 scripts/tint_lineart.py`! *(Exception: Footer scenes sit on `#560024` deep burgundy, so footer ink is `#FFFFFF`.)*
+2. **Expressive Minimalist Doodle Character Style (ZERO Realism):** Think whimsical sketchbook cartoon / Procreate doodle — slightly rounded friendly proportions, **solid filled wine-magenta hair**, simple dot/oval eyes, minimal nose/smile curve, **3–5 bold clothing folds max**, zero realistic cheekbone shading or anime cross-hatching!
+3. **High-Contrast Filled Backdrop Windows (`orbit-strip` & `how-built`):** Never leave observation-bay windows or process cards as 85% empty blank white! Fill `orbit-strip.webp` with rich **solid `#810036` deep space + crisp `#FFFFFF` cutout stars, observatory domes, satellites, and city lights** so panes pop richly through the transparent windows (mirroring the deep filled sky/clouds of `how-i-built-this`).
+4. **Opaque Interior Body Fills + Clean Alpha Outer Edges:** Keep `#FFFFFF` opaque fill inside foreground character silhouettes, shuttles, gantries, and pillars so overlapping background layers never bleed through transparent torso lines. Trim outer edge fringes cleanly (`rembg` + clean feather/threshold, zero white jagged halos!).
+5. **Zero Embedded AI Text (except clean typography vectors):** Keep live text in HTML/CSS/Inkscape SVG. Update mission stamp from `001` to **`MISSION 007 · AGENT 007`**.
+6. **Character First (`portrait-main.jpg` & `portrait-evening-shirt.jpg`):** Reference Mahi's real messy wavy hair silhouette & style — NO invented glasses!
+7. **Layered Parallax Separation:** Keep `observatory-platform-bg.png` skybay transparent (`z-index: 2` pillar in front of `z-index: 1` shuttle) and all 4 `observation-bay-bg.png` viewport panes transparent over `orbit-strip.webp`.
 
 ---
 
@@ -29,91 +30,59 @@ Every drawing across the entire portfolio MUST follow these 6 rules so nothing l
 Copy and prepend this exact block before every scene/character prompt below:
 
 ```text
-Minimalist hand-drawn editorial fountain-pen ink illustration, pure black #000000 monoline strokes on a solid flat #FFFFFF pure white background, clean rounded pen nib line weight (medium-fine architectural ink), subtle restrained 45-degree diagonal hatching only for minimal shadow edges, generous calm white negative space, flat 2D archival sketchbook style, no color fills, no gray gradients, no neon, no glow, no watercolor wash, no photorealism, no 3D shading, no embedded text or watermarks.
+Minimalist whimsical hand-drawn Procreate-style editorial ink doodle, bold pure #000000 thick-thin rounded pen outlines on flat #FFFFFF white background, SOLID black filled hair mass (matching #810036 ink lock), simplified cute charismatic character proportions (minimal dot eyes, clean expressive silhouette, 3-5 bold clothing folds max), flat opaque white interior fills, sparse architectural line detail. NO semi-realistic anime shading, NO realistic anatomical cross-hatching on faces, NO gray gradients, NO photorealism, NO 3D render, NO embedded text or watermarks.
 ```
 
 ---
 
-## 4. Complete Asset-by-Asset Prompts & Exact Specs
+## 4. Complete Asset-by-Asset Prompts & Exact Specs (incl. Nano Banana 3)
 
 ### Step 1: Explorer Character Turnaround Sheet (DO THIS FIRST!)
-- **Target outputs:** `portfolio-inputs/illustrations/character-sheet/` -> later exported to:
-  - `explorer-avatar.png` (`585×545` transparent)
-  - `explorer-standing.png` (`4000×3000` transparent, placed center-left-middle matching platform scale!)
-  - `explorer-shadow.png` (`4000×3000` transparent, hatched floor shadow right beneath feet)
-  - `explorer-seated.png` (`4000×3000` transparent, seated at observation bay)
-  - `explorer-peeking.png` (`275×284` transparent)
-- **Prompt (Attach your sharp portrait photo!):**
+- **Reference Photos:** `portfolio-inputs/identity/portrait-main.jpg` & `portrait-evening-shirt.jpg`
+- **Target outputs:** `explorer-avatar.png` (`585×545`), `explorer-standing.png` (`4000×3000`), `explorer-shadow.png` (`4000×3000`), `explorer-seated.png` (`4000×3000`), `explorer-peeking.png` (`275×284`) — all clean alpha with zero white edge halos!
+- **Prompt:**
 ```text
 [PREPEND MASTER STYLE PROMPT PREFIX]
-Character turnaround sheet of the young Indian man from the attached reference photo, drawn as a charming simplified editorial ink-sketch character: exact hair silhouette and facial likeness from photo, dressed in a clean relaxed minimalist jacket/overshirt and straight trousers. Show 4 clear separate full-body poses side by side on solid #FFFFFF white background: (1) front head-and-shoulders bust icon, (2) rear back-facing standing view looking ahead with hands relaxed, (3) 3/4 seated pose on a simple bench looking thoughtfully ahead, (4) cute small peeking pose resting chin over a horizontal edge. Keep crisp pure black lines only, simple expressive minimalism, no background clutter.
+Simple charming editorial doodle character sheet of the young Indian man from the attached photo (messy wavy textured dark hair drawn as a SOLID pure black filled silhouette, friendly confident minimal face without glasses, clean open-collar overshirt / streetwear jacket and relaxed trousers). Show 4 simple whimsical full-body poses matching Procreate flat-ink doodle aesthetics on pure #FFFFFF: (1) cute round chest-up profile avatar, (2) rear back-facing standing view looking out at a launch bay, (3) relaxed seated pose sketching in a field notebook, (4) playful chin-resting peeking doodle over a paper edge. Zero realistic hatching on skin, bold clean ink lines only.
 ```
 
-### Step 2: 5-Frame Walk Cycle (`explorer-walking.webp` — `800×600`)
-- **Target:** `portfolio-inputs/illustrations/sidebar-walk/` (5 separate aligned PNG frames -> Agent assembles `800×600` transparent animated WebP at `8–10 fps`).
-- **Prompt (Attach approved Character Turnaround!):**
+### Step 2: 5-Frame Walk Cycle (`explorer-walking.webp` — `800×600`, <= 60KB)
+- **Fix over v2:** All 5 frames MUST share an exact fixed head-top height, hip center X/Y, and foot ground-line so the walk NEVER jitters or snaps limbs! Solid `#810036` hair fill + solid `#FFFFFF` body silhouette against dark `#810036` sidebar (`assemble_walk.py`).
+- **Prompt:**
 ```text
 [PREPEND MASTER STYLE PROMPT PREFIX]
-Clean 5-frame side-profile walking animation sprite sheet in a single horizontal row on solid #FFFFFF white background, matching the exact character design and outfit from the attached character turnaround sheet. Five sequential frames walking right: contact, down, passing, up, opposite contact. Identical character height, proportions, head level, and ground baseline across all 5 frames. Inside the character's jacket/trousers keep solid opaque white fill enclosed by crisp black ink outlines so the character stays solid against dark backgrounds; NO floor ground line, NO text, NO frame boxes.
+5-frame side-profile cute minimalist doodle walk cycle sprite sheet aligned in one strict horizontal row on solid #FFFFFF background, matching the approved flat-ink doodle character (SOLID black hair, solid opaque white jacket/pants, rounded sneakers). Sequence: contact-A, down-squash, passing, up-rebound, contact-B. Identical scale, shared floor Y baseline, identical head silhouette across every frame so looping is seamless and bouncy. No floor line, no frame boxes.
 ```
 
 ### Step 3: Hero Top-Right — Observatory Launch Platform (`4000×3000` Family)
-- **File A — `observatory-platform-bg.png` (`4000×3000`):**
-```text
-[PREPEND MASTER STYLE PROMPT PREFIX]
-Wide architectural side-3/4 view of a quiet high-altitude orbital research observatory platform / launch deck. On the left third, draw one tall structural steel-and-concrete gantry support pillar rising top to bottom with a small hanging directional icon plaque (blank sign, NO letters). Across the middle-left to right, draw clean minimalist deck safety railings, one low equipment crate/bench, and clean deck edge overlooking an open launch bay. Keep the entire upper-middle and right sky/bay area completely clean flat #FFFFFF white empty space (45%+ open white canvas) so a shuttle can glide in from the right behind the left gantry pillar. Crisp architectural perspective, exact pen weight.
-```
-  *(Post-export step in Krita/Python: keep gantry pillar & deck railings filled solid `#FFFFFF` behind their `#810036` lines, and make the sky/bay region behind the railings **transparent alpha**!)*
+- **File A — `observatory-platform-bg.png` (`4000×3000`):** Bold simplified architectural gantry pillar (left), clean waist-high observatory railings, mission notice board (`AGENT 007` silhouette doodle icon, NO garbled AI text), calm empty sky/bay cut to true transparency so shuttle glides smoothly behind pillar (`z-index: 1` behind `z-index: 2`).
+- **File B — `research-shuttle-layer.png` (`4000×3000` transparent):** Stylized `MISSION 007` orbital research shuttle with bold clean contour outlines, porthole windows, solid ink stripe accents, docking fin — joyful sketchbook craft rather than CAD blueprint clutter.
 
-- **File B — `research-shuttle-layer.png` (`4000×3000` transparent):**
+### Step 4: Hero Bottom — Observation Bay Interior + HIGH-CONTRAST Orbit Strip
+- **File A — `observation-bay-bg.png` (`4000×3000` transparent panes):** Bold charming doodle interior with cozy curved bench seat, ceiling grab handles, pinned field sketch (`MISSION 007` motif), and 4 clean cut-out transparent panoramic windows.
+- **File B — `orbit-strip.webp` (`4000×676` seamless horizontal loop — HIGH CONTRAST `deep #810036` backdrop!):**
 ```text
-[PREPEND MASTER STYLE PROMPT PREFIX]
-Isolated side-3/4 sleek compact scientific research shuttle / orbital transport craft seen from slightly above/level angle matching an observatory docking deck. Clean rectangular observation windows, subtle panel seams, docked thruster housing, nose cone angled slightly left-downward as if gliding into berth along the upper half of a horizontal deck. Isolated vehicle ONLY on flat #FFFFFF white background, NO station background, NO rails, NO sky, NO people, NO text.
+Seamless tileable horizontal space & observatory panorama strip (6:1 ratio): rich SOLID pure black sky fill (will tint to deep #810036 wine backdrop) with crisp pure WHITE cutout stars, twinkling constellations, distant observatory domes on a curved planetary horizon ridge, miniature orbiting satellite, crescent moon, and a tiny UFO Easter egg. High contrast inverse ink-cut style so the view outside the transparent Observation Bay windows feels rich, moody, and unmistakable like a night train passing lit city blocks. Seamless left/right loop, zero text.
 ```
 
-### Step 4: Hero Bottom — Observation Bay Interior + Orbit Strip
-- **File A — `observation-bay-bg.png` (`4000×3000` with transparent windows!):**
-```text
-[PREPEND MASTER STYLE PROMPT PREFIX]
-Wide symmetric interior cross-section view inside a calm orbital research vessel / observation bay, aligned along the middle horizontal band of a 4:3 canvas. Features: wide curved cushioned bench seat in foreground, clean thin vertical structural ribs dividing 4 large panoramic rectangular observation windows across the back wall, subtle overhead handrail straps and ceiling ribs, small pinned field-note sheet on left bulkhead (blank, no words), compact instrument ledge. Keep interior bench/walls filled solid #FFFFFF white inside clean black outlines, and keep the glass panes of all 4 windows completely empty flat #FFFFFF white so they can be cut out cleanly to transparency for scrolling scenery behind them. No people inside.
-```
+### Step 5: Mission Pass Hand, Large Tactile Stamp Cursor & `MISSION 007` Seal
+- **`stamp-cursor.png` (`~600×500` transparent -> rendered at `128×128px`, NOT tiny `44px`!):** Bold flat-fill doodle wooden rubber stamp angled dynamically, thick `#810036` contours + crisp white highlight sheen so hovering `#panel-ticket` feels unmistakably physical!
+- **`mission-stamp-art.svg` / `png`:** Clean vector circular seal in teal (`#0B6E63`) reading `MISSION 007 · AGENT MAHIK · ORBITAL OBSERVATORY` with tiny orbital ring + star emblem.
+- **Keep Ticket Card Airy:** Clean large handwritten `"CLICK TO STAMP"` above ticket, subtle `"MISSION 007 · PUNE → ORBIT"` fields, minimal non-intrusive bottom pill AFTER stamping!
 
-- **File B — `orbit-strip.webp` (`4000×676` seamless horizontal loop):**
-```text
-[PREPEND MASTER STYLE PROMPT PREFIX]
-Seamless infinitely tileable horizontal panoramic strip (very wide 6:1 aspect ratio) showing what is seen outside an orbital observatory window: distant curved planetary horizon line, low minimalist observatory radio dishes, tiny orbiting relay satellites, a quiet crescent moon silhouette, sparse crisp dots/stars, and clean astronomical coordinate tick marks. Left edge and right edge must align seamlessly with zero vertical cut. Light airy linework with generous breathing space so it never overpowers the foreground interior.
-```
-
-### Step 5: Mission Pass Hand, Instruction & Stamp
-- **`ticket-hand.png` (`1425×1958` transparent):**
-```text
-[PREPEND MASTER STYLE PROMPT PREFIX]
-Minimalist hand-drawn illustration of a male forearm sleeve cuff and relaxed hand entering from the lower-right corner, thumb and forefinger gently pinching the corner of an invisible rectangular paper pass tilted toward upper-left. Isolated hand ONLY on pure #FFFFFF white background — do NOT draw the ticket card itself, leave the space inside the fingers empty white.
-```
-- **`mission-stamp-art.png` (`3000×3000` transparent vector/SVG in Inkscape!):**
-  - **Best built cleanly in Inkscape (not AI!)** so typography is razor-sharp: double distressed circular stamp border, outer curved text `ORBITAL OBSERVATORY · MISSION 001`, center minimalist telescope/orbit ring emblem + `MAHIK504 · PUNE`, converted via `scripts/tint_lineart.py --ink #0B6E63` (deep teal stamp ink!) or exported directly in `#0B6E63`.
-- **`stamp-cursor.png` (`~600×400` transparent):**
-```text
-[PREPEND MASTER STYLE PROMPT PREFIX]
-Small angled top-3/4 illustration of a classic wooden-handle rubber stamp tilted ready to stamp down onto paper. Crisp ink outline with solid #FFFFFF opaque white body fill inside the outline, isolated on white background, no drop shadow.
-```
-- **`click-to-launch.png` (`1600×170` transparent):** Write `"click to launch!"` cleanly with your own hand or Caveat/ink brush in `#810036`!
-
-### Step 6: Sidebar Skyline, About Parallax, Icons, Footer, 404 & Doodles
-- **`observatory-skyline.png` (`2400×360` transparent, white/soft-rose strokes):** Seamless thin horizon strip of observatory domes, pine/Deccan hill silhouettes, radio masts, and power lines — tinted `#FFFFFF` (alpha ~`0.45–0.7`) to scroll behind `explorer-walking.webp` on the `#810036` sidebar!
-- **`about-observatory-behind.png` (`2360×1640`), `about-shuttle-body.png` (`1394×421`), `about-observatory-front.png` (`2360×1640`):** 3-layer sketchbook vignette in the exact same `#810036` line style (observatory gantry/sky behind, horizontal shuttle profile moving on scroll in middle, foreground rail/beam cut-out in front).
-- **`about-sketchbook.png` (`911×715`) & `about-popup.png` (`2360×1640`):** Open spiral/bound sketchbook spread with a framed blank panel on the right half (`left: 52%, top: 8%, width: 44%, height: 60%`) where the 3-layer parallax mounts!
-- **5 About Icons (`400×340` each, white lines on transparent -> rendered `~28px` tall on About):**
-  1. `icon-coding.png` — tiny terminal window / mechanical keyboard keycap
-  2. `icon-cinema.png` — minimal film frame / vintage camera
-  3. `icon-writing.png` — open pocket notebook + fountain pen
-  4. `icon-music.png` — over-ear headphones / vinyl wave
-  5. `icon-space.png` — ringed planet + small orbital arc
-- **`footer-observatory.png` (`1497×640`) & `companion-rover.png` (`587×714`) — WHITE INK ON TRANSPARENT!**
-  - Generate in black-on-white first using the Master Prefix, then run `py -3 scripts/tint_lineart.py --ink #FFFFFF` so crisp white ink lines sit directly on `#560024` deep burgundy!
-  - Subject: quiet end-of-mission lunar/orbital landing pad with a small bench, beacon dish, and tiny empty sign frame (`OBS · END`), plus separate **Mini Rover (or Cat) Companion** (`companion-rover.png`) sitting beside the pad.
-- **`404-observatory.png` (`1672×1316`)**: Explorer standing in front of an orbital airlock/caution barrier (`STOP 4...04`) looking puzzled at a floating star chart — no copied text baked inside!
-- **Playful Mini Doodles (`doodle-peek.png`, `doodle-hint.png`, `doodle-divider-arrow.png`, `how-built-doodle.png`, `scrapped-cry.png`, `github-peek.png`, `favourite-illustration.png`)**: Individually drawn/generated small spot doodles of your exact explorer character!
+### Step 6: High-Contrast Work Cards (`Orchestra`, `Limitless`, `How I Built`), Interactive About & Play Assets
+- **Cards `03 (Orchestra)` & `04 (Limitless)` (`Nano Banana 3` Editorial Scenes — NO white-on-white clipping wireframes!):** Generate rich high-contrast illustrated feature cards (e.g. deep burgundy `#4B0825` / warm rose-tinted studio scenes showing an stylized operator deck, multi-agent constellation, or skewed terminal HUD with crystal-clear legible graphics centered away from top-right badge & bottom-left `.work-panel__caption` box).
+- **`how-built-thumb.png` (`2100×800` full-bleed `21:8`, NO dead 60% white void on left!):** Bold saturated `#810036` space-observatory window scene on the left/center filled with puffy white doodle clouds, twinkling stars, hanging Saturn mobile, and Mahi doodle sketching on the right with a desk lamp & mug — leaving calm atmospheric backdrop behind the bottom-left white caption card!
+- **Footer Full-Width Rover Animation Set:**
+  - `footer-observatory.png` (`1497×640` white ink `#FFFFFF` on transparent `#560024`)
+  - `companion-rover.png` + `rover-obstacle.png` (white ink cute Mars Rover with rolling wheels & antenna + jagged little crater/space-rock obstacle so JS/GSAP animates the rover driving full viewport width left→right, bumping rock with `"!?"` spark & hop, recovering, zooming off right edge, wrapping endlessly!).
+- **About Page Assets (`1–4` Interactive Sketchbook Spreads + Rich Parallax + Easter Eggs):**
+  - Upgrade `about-observatory-behind.png` + `about-observatory-front.png` with distant buildings, dome silhouettes, and scattered stars so the scene matches the platform density.
+  - Individual clean PNG spreads/spot doodles for the **4-page flippable sketchbook** (`01 Origins`, `02 Systems & ML`, `03 Gym / Rides / Gaming`, `04 Spartan Mindset`).
+  - Curated micro-stickers in `#810036` ink (`tiny alien`, `UFO`, `ringed planet`, `shooting star`, `coffee cup`, `tiny cat/rover`).
+- **Play Page Header + 6 Reference Doodle Templates (`IDEAS`):**
+  - Rich header drafting scene (`observatory easel, hanging constellation banner, scattered pencils, UFO mobile, coffee cup`).
+  - **6 clean single-color SVG/PNG doodle guide templates** for the canvas **`IDEAS`** drawer (`Space Shuttle`, `Mars Rover`, `Observatory Dome`, `UFO`, `Saturn`, `Cute Alien`).
 
 ---
 

@@ -1,157 +1,137 @@
-# CRAFT_ANYTHING_MASTER_PROMPT.md — Complete Master Prompt & Guide for Craft Anything
+# CRAFT_ANYTHING_MASTER_PROMPT.md — Upgraded v3 Master Prompt & Audit Fix Guide for Craft Anything
 
-> **Purpose:** Use this prompt to test **Craft Anything** at full fidelity (giving it our complete Orbital Observatory spec, exact colour tokens, asset rules, verified GitHub facts, real project screenshots, and explicit fixes for every issue seen in the v1 prototype at `http://127.0.0.1:64877/`).
-> *(Meanwhile, we will still execute the clean Phase 0 → Phase 8 engineering build inside `C:\Users\Asus\Projects\mahi-portfolio` with Antigravity + Codex CLI.)*
-
----
-
-## Step 1: What Files & Links to Give Craft Anything Together
-Attach or point Craft Anything to **all three** of these:
-1. **`portfolio2026-7-main.zip`** — STRICTLY as visual composition, proportion, spacing, and interaction-density reference (ZERO copied files, ZERO Elaine names/routes/art).
-2. **`mahi-portfolio` (`C:\Users\Asus\Projects\mahi-portfolio` zipped OR GitHub repo `https://github.com/mahik504/mahi-portfolio`)** — Already contains our full `agent-docs/`, `mahi-docs/`, `scripts/tint_lineart.py`, and **60+ verified real screenshots/diagrams** inside `portfolio-inputs/project-media/` (`astroverse/`, `xplainai/`, `creative-lab/`) and `portfolio-inputs/identity/github-profile/`.
-3. **Copy-paste the Master Prompt in Step 2 below** (and optionally drop a sharp portrait photo of yourself + `resume.pdf` before running!).
+> **Purpose:** Upgraded visual + architectural + Nano Banana 3 prompt built directly from auditing **Craft Anything v2** (`http://127.0.0.1:57848/` in `C:\craft_anything\app`) against the live inspiration (`https://www.elaineyu.design/` + `portfolio2026-7-main.zip`).
+> Targets **Wall of Portfolios / Awwwards craft quality**, **100% original doodle identity based on Mahi's real photos**, and **zero layout/contrast/asset bugs**.
 
 ---
 
-## Step 2: Copy-Paste Master Prompt for Craft Anything
+## Step 1: Give Craft Anything All Verified Project Inputs Together
+
+Before pasting Step 2, make sure Craft Anything can read:
+1. **`C:\Users\Asus\Projects\mahi-portfolio`** (GitHub: `https://github.com/mahik504/mahi-portfolio`) — Now updated with:
+   - Mahi's 3 sharp portrait photos in `portfolio-inputs/identity/` (`portrait-main.jpg`, `portrait-evening-shirt.jpg`, `portrait-mirror-brown.jpg`)
+   - Mahi's 5 personal lifestyle/adventure photos in `portfolio-inputs/personal-photos/` (`mountain-ridge-action.jpg`, `snow-peaks-goggles-bw.jpg`, `waterfall-bw.jpg`, `skyline-motion-blur.jpg`, `night-skyline-bridge-bw.jpg`)
+   - 60+ real project media assets in `portfolio-inputs/project-media/` (`astroverse/`, `xplainai/`, `creative-lab/code-colors/`)
+   - Updated `mahi-docs/INTAKE.md`, `mahi-docs/DRAWING_AND_ASSET_GUIDE.md`, and verified `agent-docs/` (`DESIGN.md`, `MOTION_SPEC.md`, `PROJECT_FACTS.md`, `REFERENCE_RECON.md`)
+   - Python ink-tint & transparency helpers (`scripts/tint_lineart.py`, `scripts/remove_bg.py`, `scripts/assemble_walk.py`, `scripts/inspect_assets.mjs`)
+2. **`C:\Users\Asus\Projects\mahi-portfolio\reference\elaine\`** (`portfolio2026-7-main.zip` + live screenshots in `reference/elaine-live-screenshots/`) — Visual craft & choreography benchmark only (zero copied identity/routes/art).
+3. **Target workspace to upgrade:** **`C:\craft_anything\app`** (plus inspect Mahi's real repos on GitHub `https://github.com/mahik504` and locally in `C:\Users\Asus\Projects\`).
+
+---
+
+## Step 2: Copy-Paste v3 Upgrade Master Prompt for Craft Anything (Hydrogen + Nano Banana 3)
 
 ```text
-Build a flagship, illustration-led, animation-rich personal developer portfolio for Mahaveer Singh Gehlot ("Mahi" / GitHub: mahik504) inspired by the layout grammar, bento discipline, layered parallax choreography, and playful craft of the attached `portfolio2026-7-main.zip` — rebuilt 100% originally for Mahi's identity, engineering projects, and visual world.
+Upgrade the Orbital Observatory portfolio in `C:\craft_anything\app` from its current v2 draft (~21–45% likeness) to a 10/10 Wall-of-Portfolios flagship experience inspired by the editorial craft, whimsical doodle art style, tactile interactions, and spatial proportions of `https://www.elaineyu.design/` (`portfolio2026-7-main.zip`) — rebuilt 100% originally for Mahaveer Singh Gehlot ("Mahi" / GitHub: `mahik504`).
 
-Also read the attached/linked `mahi-portfolio` repository (`AGENTS.md`, `agent-docs/REFERENCE_RECON.md`, `agent-docs/DESIGN.md`, `agent-docs/MOTION_SPEC.md`, `agent-docs/PROJECT_FACTS.md`, `agent-docs/ASSET_MANIFEST.md`, `mahi-docs/DRAWING_AND_ASSET_GUIDE.md`) and use the real screenshots/diagrams already staged inside `mahi-portfolio/portfolio-inputs/project-media/`.
+Read ALL updated inputs first:
+- `C:\Users\Asus\Projects\mahi-portfolio\mahi-docs\INTAKE.md`
+- `C:\Users\Asus\Projects\mahi-portfolio\mahi-docs\DRAWING_AND_ASSET_GUIDE.md`
+- `C:\Users\Asus\Projects\mahi-portfolio\agent-docs\PROJECT_FACTS.md`, `DESIGN.md`, `MOTION_SPEC.md`
+- Mahi's REAL photos staged in:
+  - `C:\Users\Asus\Projects\mahi-portfolio\portfolio-inputs\identity\portrait-main.jpg`
+  - `C:\Users\Asus\Projects\mahi-portfolio\portfolio-inputs\identity\portrait-evening-shirt.jpg`
+  - `C:\Users\Asus\Projects\mahi-portfolio\portfolio-inputs\identity\portrait-mirror-brown.jpg`
+  - `C:\Users\Asus\Projects\mahi-portfolio\portfolio-inputs\personal-photos\*`
+- `C:\Users\Asus\Projects\mahi-portfolio\reference\elaine-live-screenshots\` (especially `step_8.png`, `step_10.png`, `step_12.png`, `step_14.png`)
 
-======================================================================
-1. CREATIVE DIRECTION: "THE ORBITAL OBSERVATORY"
-======================================================================
-Translate the reference's train-station journey into Mahi's original **Orbital Observatory** — a quiet, tactile, hand-drawn scientific field journal & mission log:
-- Train Journey         -> Orbital Expedition & Field Log
-- Boarding Ticket       -> Mission Pass (`MISSION 001`, `FROM: PUNE -> TO: ORBIT`, `PASSENGER: YOU!`, live `Asia/Kolkata` `IST` clock)
-- Train Platform        -> Observatory Launch Platform (gantry pillar on left, railings, research shuttle gliding in behind the pillar)
-- Train Interior        -> Observation Bay Window (4 transparent viewport panes revealing a seamlessly scrolling orbital horizon/satellite strip behind them)
-- Walking Girl          -> Male Explorer character (based strictly on Mahi; NEVER assume glasses, backpack, or random Chinese characters like "浩" — leave face clean/minimalist if no clear portrait is supplied yet!)
-- Train Stations / Nav  -> 4 Orbital Navigation Stops (`home`, `work`, `about`, `play`)
-- Footer Station + Cat  -> Quiet End-of-Orbit Landing Pad + Mini Rover (or Satellite) companion with interactive speech bubbles
+You MAY use Orchestra Workflow skills (`taste-design`, `gsap-core`, `gsap-timeline`, `impeccable`, `unslop`), Nano Banana 3 image generation, and MIT open-source packages (`@fontsource/*`, `gsap`, `perfect-freehand`, `roughjs`, `Nodlik/react-pageflip` or clean CSS 3D flipbook). Do NOT bloat the stack with paid services or heavy 3D canvases.
 
-STRICT ORIGINALITY BOUNDARY:
-- Zero mention of Elaine Yu anywhere in code, routes, meta tags, alt text, or UI.
-- Zero legacy slugs like `/ibm-z-devops` (my v1 prototype kept that route — remove it completely!).
-- Zero railway text like `终点 · END` or `PLT-01`.
-- Never copy the reference's IBM striped-M / eye-cloud graphic for AstroVerse.
+Fix EVERY single defect audited in the current `http://127.0.0.1:57848/` build:
 
 ======================================================================
-2. EXACT COLOUR SYSTEM (DO NOT USE HOT PINK)
+1. BIGGEST FIX: TRUE DOODLE ART STYLE + CHARACTER LIKENESS (NO SEMI-REALISM!)
 ======================================================================
-Use `#810036` deep wine-magenta (NOT neon/hot pink `#D60065`). Route 100% of colours through CSS variables in `tokens.css`:
-- `--brand`:        #810036   (Outer page background, sidebar, nav backdrop, primary line-art ink & borders)
-- `--brand-dark`:   #560024   (Work footer strip, `.site-footer` background, pressed states)
-- `--brand-bright`: #A6144F   (Hover highlights, active interactive accents)
-- `--brand-soft`:   #DFB6C6   (Secondary subtle ink hatching / window fill)
-- `--brand-wash`:   #F6E9EE   (Subtle tag & button hover washes)
-- `--paper`:        #FBF8F6   (Warm archival paper accents)
-- `--surface`:      #FFFFFF   (Crisp bento hero panels, work cards, ticket card, speech bubbles)
-- `--ink`:          #221319   (High-contrast plum-graphite body & heading text on light panels)
-- `--ink-muted`:    #6E5660   (Secondary metadata, timestamps, muted tags)
-- `--stamp`:        #0B6E63   (Deep teal reserved ONLY for stamped Mission Pass seal + splatter)
-- `--accent-brass`: #B58338   (6px live telemetry dot only; never small text)
+Why v2 missed the reference feel: your current illustrations (`explorer-avatar.png`, `explorer-standing.png`, `explorer-seated.png`, `explorer-walking.webp`, `how-built-thumb.png`, `about-sketchbook.png`) look like detailed semi-realistic anime/portrait sketches with fine face cross-hatching and jagged white edge halos.
 
-Typography:
-- Display Serif: `Noto Serif JP` (light 300 for name & section headings, 700 for card titles)
-- Mono UI / Body / Data: `Space Mono`
-- Handwritten Annotations: `Caveat` (small notes/ticket callouts only — never paragraphs)
+Regenerate ALL character, hero, scene, and doodle illustrations using Nano Banana 3 + Python ink conversion (`scripts/tint_lineart.py` + `scripts/remove_bg.py`) following the EXACT Reference Doodle DNA:
+- **Bold Flat-Fill Minimalist Doodle Style:** Rounded friendly sketchbook proportions, thick-thin monoline outer contours (`#810036`), minimal expressive dot/pill eyes, simple nose/smile curves, max 3–5 clothing fold lines, ZERO fine cheek/chin portrait cross-hatching, ZERO white edge halo noise!
+- **SOLID `#810036` FILLED HAIR MASS:** Like Elaine's solid blue hair silhouette, Mahi's character MUST have **solid `#810036` wine-magenta filled messy wavy hair** modeled strictly on `portrait-main.jpg` and `portrait-evening-shirt.jpg` (no invented glasses! relaxed open-collar overshirt / jacket / clean tee vibe).
+- **Clean Opaque `#FFFFFF` Interior Fills:** Keep solid `#FFFFFF` inside character bodies, shuttles, pillars, and walls so overlapping layers never show through transparent ink lines.
+- **Fix `explorer-walking.webp` (`800×600`, <= 60KB):** Current v2 walk breaks limbs/judders frame-to-frame. Generate a crisp 5-frame side-profile doodle walk sheet aligned strictly to identical head-top height, hip anchor, and foot baseline with solid `#810036` filled hair + solid `#FFFFFF` outfit outlines, looping seamlessly at 9–10 fps without stride clipping.
+- **Fix `orbit-strip.webp` (Bottom Hero Panorama Window Contrast):** Current v2 Observation Bay panes look washed-out ~95% empty white. Make `orbit-strip.webp` a HIGH-CONTRAST **solid `#810036` deep space / cosmic panorama with crisp `#FFFFFF` cutout stars, observatory domes, crescent moon, satellites, and a subtle UFO Easter egg**, scrolling endlessly behind the 4 transparent window cutouts — matching the rich atmospheric density of the reference!
 
 ======================================================================
-3. EXACT LAYOUT, PROPORTIONS & FIXES OVER V1
+2. SIDEBAR IDENTITY, READABILITY & "MAHI" TYPOGRAPHIC LOCKUP
 ======================================================================
-Prefer Vite MPA (Vanilla HTML/CSS/ES Modules + GSAP) matching the reference's light weight, OR if building in Vite + TS, preserve these exact measured proportions with ZERO clipping or overflow:
-
-Desktop (`1440×900`):
-- Top `#main-nav` (`height: ~78px`, `100%` width): 4 evenly spaced stops (`home`, `work`, `about`, `play`) ALL visible above the fold. Do NOT push `play` off the right edge!
-- `.page-body`: 2-column CSS Grid `200px 1fr` (`overflow: hidden` inside `calc(100vh - 78px)`).
-- Fixed Left Sidebar (`.left-col`, `200px` wide):
-  - Hand-drawn explorer avatar (`64px`, hover speech bubble)
-  - Name (`Mahaveer / Gehlot.` or `Mahi.` in `40px` `Noto Serif JP` light)
-  - Short tagline: `"I build systems that think, explain, and create."`
-  - 3 compact verified facts:
-    1. `@MIT-WPU` — `B.Tech CSE · AI & Data Science`
-    2. `@CSI MIT-WPU` — `Technical Member`
-    3. `OPEN SOURCE` — `Explainable ML & Agent Infra`
-  - `.sidebar-walk` (`140px` tall): seamless observatory skyline scrolling behind a smooth walking explorer animation
-  - `RECRUITER MODE` button at bottom (toggles instant summary panel w/ live `Asia/Kolkata` `IST` clock, links, verified projects, and resume download)
-- Right Content (`.right-scroll`, `height: 100%; overflow-y: auto; overflow-x: hidden;`):
-  - **Hero (`.panels`, `height: 100%` above the fold at `1440×900`!):**
-    - `.row-top` (`flex: 1`, `grid-template-columns: 0.85fr 1fr`, `gap: 10px`): Left panel = `01` Mission Pass; Right panel = Observatory Launch Platform. Neither panel may clip horizontally off the right edge!
-    - `.panel-bottom` (`flex: 0.75`): Wide Observation Bay panoramic window panel.
-  - **Selected Work (`#work`):**
-    - `grid-template-columns: 200px 1fr` (left title column `STOP 01 / Selected Work.`, right **2-column** card grid `repeat(2, 1fr); gap: 14px` — do NOT collapse to 1 giant column on desktop or clip `"Selected Work."`!).
-    - Include **4 Flagship Cards (2×2)** + **1 Full-Width (`grid-column: 1 / -1; aspect-ratio: 21/8`) "How I built this" Card**!
-  - **Footer:** Darker `#560024` band with centered **white-ink (`#FFFFFF`)** end-of-orbit illustration + interactive companion rover, identity, socials, resume, copyright.
-
-Mobile (`<= 900px`, tested at `390×844` & `360×800`):
-- NO desktop-only gate!
-- Fixed top 4-stop nav + top-left `38×38` hamburger toggle opening `.left-col` as a slide-in drawer (`min(78vw, 300px)`) with scrim + Escape dismiss.
-- Single-column stacked panels (`aspect-ratio: 4/3` for platform, `4/1.8` for observation bay).
-- Fix mobile ticket stamping overlap: ensure `"LAUNCH AUTHORIZED"` / instruction text never wraps onto the ticket card border, and keep the stamp scale/position clean so ticket metadata remains readable.
-- Ensure `VISIT SITE ↗` badges never collide with tilted browser frames.
+- **Full Name:** Display Mahi's full name **`Mahaveer` / `Singh Gehlot.`** (NEVER drop "Singh"!). Keep elegant editorial sizing (`Noto Serif JP` / `Instrument Serif` light `300`) so it breaks cleanly over 2 lines without cramping.
+- **Stylized `Mahi` Display Signature Lockup:** Pair an iconic aesthetic display serif italic / bespoke SVG brush script lockup **`Mahi`** in key touchpoints (Footer identity alongside `[doodle-avatar] Mahi`, About flourish, custom `MG` / `Mahi` emblem favicon) so both his iconic nickname `Mahi` and full name `Mahaveer Singh Gehlot` shine.
+- **Fix Blurred/Cramped `@MIT-WPU` & `@CSI MIT-WPU` Sidebar Badges (`global.css`):** Bold `Space Mono 700` at `11px` blurs `@` into `MIT-WPU` on dark wine (`#810036`). Switch `--font-mono` cleanly to crisp **`JetBrains Mono`** or **`IBM Plex Mono`** (load exact weights `400`, `500`, `600` via `@fontsource`), set weight `500–600`, letter-spacing `0.06em`, `font-size: 11.5px`, add clean spacing after `@` (`@ MIT-WPU`, `@ CSI MIT-WPU`), and refine row spacing.
 
 ======================================================================
-4. ILLUSTRATION CRAFT & ANIMATION QUALITY (NO STICK FIGURES!)
+3. HERO TICKET (`MISSION 007`), LARGE STAMP CURSOR & EASTER EGGS
 ======================================================================
-- Do NOT produce geometric stick-figure SVGs (no circle heads with two straight stick legs or plain `<rect>` boxes!).
-- Create genuine hand-inked editorial field-journal illustrations in `#810036` monoline fountain-pen style on `#FFFFFF` (with `#FFFFFF` crisp lines on `#560024` for the footer), restrained 45-degree hatching, rounded nib caps, and generous `40–60%` calm white negative space.
-- Keep hero scene layers cleanly separated on a matching `4:3` (`4000×3000` aspect) coordinate grid:
-  1. Launch Platform Background (`z-index: 2`): opaque left gantry column + railings, transparent open sky bay so the shuttle glides **behind** the gantry pillar.
-  2. Research Shuttle Layer (`z-index: 1`): glides smoothly from `translate(115%, -6%) rotate(3deg)` to `(0, 0) rotate(0)` after stamping.
-  3. Explorer Shadow + Standing Explorer (`z-index: 3 & 4`): subtle `2.6s` idle bob + clickable/tappable hotspot with speech bubble (`waiting` lines before stamp, `launched` lines after stamp).
-  4. Observation Bay Interior (`z-index: 2`) with **truly transparent window cutouts** revealing the seamless horizontal `Orbit Strip` (`z-index: 1`) + seated Explorer (`z-index: 3`) fading in after launch.
-- Use a single coordinated timeline (GSAP recommended) for:
-  `Hover/Focus Scan Beam (850ms)` -> `Click/Enter/Space Stamp (#0B6E63 at pointer coord clamped inside ticket) + Ink Splatter` -> `Shuttle Arrival (1.5s)` -> `Observation Bay Explorer Fade + Seamless Orbit Drift` -> `Typewriter Captions` -> `Explore Cue & ↺ Reset`.
-- Fine-pointer desktop only (`(hover: hover) and (pointer: fine)`): custom orbital dot + lagging ring cursor + `"view mission →"` pill over work cards + stamp cursor over Mission Pass. Respect `prefers-reduced-motion: reduce` (render complete final static state).
+- **Mission Code Upgrade:** Change `MISSION 001` everywhere (`HomePage.tsx`, `mission-stamp-art`, `portfolio.ts`) to **`MISSION 007`** / **`AGENT 007`**.
+- **Fix Micro-Sized Stamp Cursor (`global.css:120`):** Currently `.cur-stamp` is tiny `44×44px`! Enlarge it to a crisp tactile **`124×124px`** tilted wooden rubber stamp (`stamp-cursor.png`) following mouse smoothly over `#panel-ticket`, with a subtle press/rotate feedback on click and playful horizontal reject shake if clicked off-ticket.
+- **Keep Ticket Card Pure & Airy:** Remove the cluttered box badge `STAMPED · HAVE A SAFE FLIGHT` and `[explore missions v] [reset]` buttons crowding the top/bottom center of `#panel-ticket`. Above the ticket, show ONLY crisp large hand-lettered ink **`CLICK TO STAMP`** (fades cleanly when stamped); reveal a subtle unobtrusive bottom corner `↺ reset · missions ↓` pill ONLY after stamping.
+- **Add Interactive Micro-Details & Personality Easter Eggs:** Clickable speech bubbles across avatar, platform standing explorer, docked shuttle (`AGENT 007 docked cleanly`), and tiny interactive cosmic doodles (wink star, tiny alien/UFO peeking when hovered) without cluttering calm negative space.
 
 ======================================================================
-5. VERIFIED GITHUB PORTFOLIO CONTENT & REAL MEDIA
+4. WORK SECTION: FIX ORCHESTRA, LIMITLESS & "HOW I BUILT THIS"
 ======================================================================
-Use ONLY verified facts and REAL screenshots/diagrams from `mahi-portfolio/portfolio-inputs/project-media/` (never invent fake employers, metrics, testimonials, or awards):
-
-- **Card 01 — AstroVerse / AstroLens** (`/work/astroverse.html`)
-  - Subtitle: *Explainable Exoplanet Transit Vetting (`EvoMoE` + `AstroLens` + FastAPI)*
-  - **Use real screenshot:** `astrolens-cockpit.png` (inside clean frame or hover reveal) + `fig_pipeline.png` / `fig_evomoe_pub.png` inside case study!
-  - **Facts:** 3 experts (Multi-Scale 1D CNN `1,040,321` params, Folded-Sequence Transformer `427,617` params, Physics MLP reading 12 TIC stellar columns) + softmax confidence gate (`1,485,605` total params, `7.64 ms` CPU median in manuscript benchmark). Credit teammates **Shruti Srivastava** and **Taher Babat** (MIT-WPU). Honestly state limitation: catalog-scale precision/recall/AUPRC/ECE remain *Pending Large-Scale Run* in `Model_Card.md`.
-
-- **Card 02 — XplainAI** (`/work/xplainai.html`)
-  - Subtitle: *Evidence-First Epistemic Research OS (`EGI 2.0` + 2D/3D Graph)*
-  - **Use real screenshots:** `01_hero_workspace_canvas.png`, `02_live_research_cockpit.png`, `03_3d_evidence_constellation.png`, `02-2d-flow-dag.png`, `04-sources-dossier.png`.
-  - **Facts:** Decomposes claims, grounds propositions against retrieved source chunks, maps support/contradiction edges across 2D ReactFlow DAG & 3D WebGL constellation, includes native MCP server & Redis circuit breakers. Note association with IIIT Pune hackathon finals without inventing unverified metrics.
-
-- **Card 03 — Orchestra Workflow** (`/work/orchestra-workflow.html`)
-  - Subtitle: *Deterministic Control Plane for Multi-Host Coding Agents (`v5.5.0`)*
-  - **Visual:** Clean `#810036` orbital control-plane SVG diagram illustrating the 8-stage pipeline (`Discover -> Classify -> Research -> Synthesize -> Design System -> Human Gate -> Implement -> Visual QA -> Iterate`) and capability/executor/memory separation. *(DO NOT use the Coffee Roastery test PNGs.)*
-  - **Facts:** Supports Antigravity, Cursor, Claude Code, Codex, and `jcode`; deterministic keyword router (`orchestra compile`), 33 capabilities across 42 domains, strict `NOT_RUN` / `ABSENT` reporting discipline; honest limitation that paired eval `compare.go` stays disabled.
-
-- **Card 04 — Limitless Claude** (`/work/limitless-claude.html`)
-  - Subtitle: *Multi-Provider Coding Agent Runtime & Priority Failover Gateway (`v8.5.0`)*
-  - **Visual:** Clean `#810036` architectural routing SVG diagram (Client CLI/Desktop -> Limitless -> Local OmniRoute Gateway `127.0.0.1:20128` -> Priority Tiers & Failover Cascade).
-  - **Facts:** Node.js `>=22` MIT runtime preventing single-provider rate-limit lock-in via priority routing combos, prompt tiering, and `doctor` diagnostics. Focus on routing architecture without inflating unverified SLA claims.
-
-- **Full-Width Card 05 — Behind the Scenes: How I Built This** (`/how-i-built-this.html`)
-  - Wide `21:8` illustrated card spanning both columns showcasing the planning, dual-agent engineering workflow, layered illustrations, and build log.
+- **Fix Cards `03 · Orchestra Workflow` & `04 · Limitless Claude` (`5c136159.png`):** Current SVG wireframes blend invisibly into `#FFFFFF`, overlap `.work-panel__caption` at bottom-left, and clip nodes at corners/top-right `VIEW REPO ↗`.
+  - Generate **custom high-contrast Nano Banana 3 editorial visuals / stylized cockpit compositions** on rich contrasting surfaces (e.g., `#4B0825` deep wine-plum dark console card for Orchestra Workflow showing 8-step control plane flow & multi-host routing; `#F6E9EE` / `#221319` contrasting editorial schematic card for Limitless Claude showing OmniRoute `127.0.0.1:20128` 3-tier failover) with built-in safe quiet zones (`bottom-left 45%×35%` and `top-right 25%×15%`) so `.work-panel__caption` and `VIEW REPO ↗` NEVER collide with diagram lines or clip edges!
+- **Fix `How I built this site` (`how-built-thumb.png` `21:8`):** Current card wastes 60% empty white space on the left because `object-fit: contain; object-position: right bottom`.
+  - Compose a **full-bleed saturated `#810036` observatory window panorama** filling the left & middle with puffy white doodle clouds, constellations, tiny hanging planet mobile, and clean contrast, while Mahi's flat-fill doodle explorer sits sketching/reading at a desk with a notebook & mug on the right — matching Elaine's blue-sky window energy 1:1 in wine-magenta!
 
 ======================================================================
-6. COMPLETE MULTI-PAGE ROUTES TO DELIVER
+5. FOOTER: FULL-WIDTH OBSTACLE ROVER LOOP + `Mahi` + REAL PLAYLISTS
 ======================================================================
-1. `/` (`index.html`) — Orbital Observatory hero + 2-column Selected Work (4 Flagships + full-span Process card) + Recruiter Mode + End-of-Orbit Footer
-2. `/about.html` — Bio, `about-the-orbit.html` link, 3-layer parallax observatory sketchbook, Polaroid photo slots, MIT-WPU / CSI / Open-Source experience, 5 custom `#FFFFFF` ink interest icons
-3. `/about-the-orbit.html` — Short essay on why the Orbital Observatory & systems that explain themselves
-4. `/play.html` — Interactive `#doodle-canvas` (undo up to 25 steps, clear, stroke count, peeking explorer bubble, Stop 4...04 wrong-orbit graphic) **PLUS** a Creative Lab gallery featuring **Code&Paint** (`v5.0.0`), **Code&Colors** (`v1.0.0`, live `https://code-colors.vercel.app`, using real `.webp` sample artworks from `creative-lab/`), **LYRA** (local operator prototype), and **AirLens** (college AQI visualization).
-5. `/how-i-built-this.html` — 3-column layout (`200px` sidebar + `56px` sticky vertical section track + narrative)
-6. `/work/astroverse.html`, `/work/xplainai.html`, `/work/orchestra-workflow.html`, `/work/limitless-claude.html` — Reusable case-study layout (`200px` sidebar + `56px` sticky vertical track + ticket-style project meta box + architecture diagrams + real screenshots + limitations)
-7. `/404.html` — Wrong-orbit recovery page
+- **Animate Mars Rover Across the FULL Footer Width (`#site-footer`):** Don't trap `companion-rover.png` statically inside the centered 500px landing pad!
+  - Render the centered white-ink observatory landing pad (`footer-observatory.png`), and beneath/across it render a **full-viewport-width dashed lunar/Martian surface track (`100%` of footer width)** with a small sketched moon rock / crater obstacle mid-track:
+  - GSAP / CSS loop: Rover drives continuously left -> right across the ENTIRE footer -> bumps/crashes lightly into the crater/rock obstacle (mini chassis tilt, comic `"!?"` spark bubble, slight bounce-hop over rock) -> lands cleanly on wheels -> zooms off the right viewport edge -> wraps smoothly back in from the left edge! Clicking toggles pause + cycles Mahi's playful rover quips; honor `prefers-reduced-motion`.
+- **Footer Signature & Both Spotify Playlists (`Layout.tsx`):**
+  - Replace `[avatar] Mahaveer` with `[doodle-avatar] Mahi` (stylish editorial display serif italic / bespoke calligraphic lockup alongside subtle handwritten SVG flourish).
+  - Replace `github.com/mahik504 ↗` in `.footer-tagline` with Mahi's TWO verified Spotify playlists:
+    - **`made with ♥, In Love 🤌🏻💗 ↗ & Just Me 😮‍💨🫶🏻 ↗, and a few too many open terminals...`**
+    - Links:
+      - `In Love 🤌🏻💗` -> `https://open.spotify.com/playlist/6xlec9SO8IscuNYJNLJuqF`
+      - `Just Me 😮‍💨🫶🏻` -> `https://open.spotify.com/playlist/00ROXXH5UQeUfrjA04bcLc`
 
-Verify the finished build in Playwright across `1440×900` and `390×844` (plus interactive ticket stamp/reset, mobile drawer toggle, all 4 nav stops visible, zero console errors, zero horizontal overflow, and zero overlapping text) before finishing!
+======================================================================
+6. ABOUT PAGE: INTERACTIVE 4-PAGE SKETCHBOOK, REAL PHOTOS & MAHI VOICE
+======================================================================
+- **Replace Flat Static `about-sketchbook.png` (Empty Right Page Bug!) with Interactive 4-Page Flip Sketchbook:**
+  - Build a true **1–4 spread interactive flipbook** (using MIT `Nodlik/react-pageflip` or tactile 3D page-turn curl component; click left/right page corners or `< Prev / 01-04 / Next >` controls).
+  - Every spread pairs **Elaine-style doodle scene on one page** + **intentional mixed typography & personal story on the facing page**:
+    1. `Spread 01 — The Curious Mind`: Early curiosity, taking systems apart, refusing black boxes.
+    2. `Spread 02 — Proof Over Hype`: Shipping `AstroVerse`, `XplainAI`, `Orchestra`, `Limitless` line by line.
+    3. `Spread 03 — Kinetic Discipline`: Gym weights, competitive gaming focus, late-night rides & chasing light with a camera.
+    4. `Spread 04 — Built Different / Notes`: Quiet writing, poetic edge, Spartan persistence (*"outlast, outthink, outbuild"* — confident, sharp, never cringe).
+- **Humanized Poetic + Gen-Z Ambitious Copy & Tasteful Quoted Lines:**
+  - Rewrite generic AI bio boilerplate into Mahi's real voice — blending coding obsession with his hobbies (**gaming, sports, gym, riding, photography, writing**), relentless drive to win, and poetic sharpness. Add curated subtle quote callouts in muted `#6E5660` / `#221319` (`"` marks) ONLY where typography breathes beautifully.
+- **Upgrade Observatory Parallax & Doodle Stickers:** Enrich `about-observatory-behind` & `front` with stars, observatory skyline domes, and subtle animated doodle stickers (cute companion, tiny UFO, alien, shooting star) anchored cleanly along corners/margins without cluttering text.
+- **Replace `astrolens-cockpit.png` Polaroid with Real Photos (`portfolio-inputs/`):** Use `portrait-main.jpg`, `mountain-ridge-action.jpg`, `snow-peaks-goggles-bw.jpg`, `waterfall-bw.jpg`, `night-skyline-bridge-bw.jpg` in a responsive angled taped polaroid collage (zero cropped UI charts pretending to be selfies!).
+
+======================================================================
+7. PLAY / CREATIVE LAB PAGE: `IDEAS` TEMPLATES, LIKENESS CHECK & `SAVE`
+======================================================================
+- **Upgrade Play Header Illustration:** Replace the sparse blank stanchion frame with an atmospheric Elaine-style studio drafting desk, hand-lettered constellation sign, hanging planet mobile, pencil jar, and subtle twinkling doodle sparks.
+- **Upgrade `ORBITAL SKETCHBOOK` (`perfect-freehand`):**
+  1. Keep Freehand mode clean by default (`0` barriers to start drawing).
+  2. Add **`IDEAS`** button/bar with **6 traceable doodle templates** (`Space Shuttle`, `Mars Rover`, `Observatory Dome`, `UFO`, `Saturn`, `Cute Companion`), each toggleable as a faint translucent `#DFB6C6` guide on the grid canvas + small reference preview card.
+  3. Add **`CHECK SCORE`** button (visible when a template is active) computing deterministic **pixel Grid-IoU + dilated contour overlap (0–100% likeness)** against an offscreen raster of the chosen reference SVG/template, displaying honest feedback (`"84% cosmic match — crisp rings!"`).
+  4. Add **`SAVE PNG`** button exporting crisp high-DPI archival card PNG (`paper #FBF8F6` + wine `#810036` strokes + subtle `drawn on mahi's orbital pad` footer mark).
+- **Clean Up Lab Gallery Below:**
+  - **REMOVE the `"Experiments in Code & Pigment"` section title** completely.
+  - **REMOVE duplicate `Code&Paint`** card — keep **`Code&Colors`** ONLY (`https://code-colors.vercel.app`, backed by verified media in `portfolio-inputs/project-media/creative-lab/code-colors/`), framed cohesively with genuine systems experiments (`LYRA`, `AirLens`).
+
+======================================================================
+8. RECRUITER MODE & VERIFIED REPO FACTS (NO FAKE NUMBERS!)
+======================================================================
+- **Eliminate Blank Right-Side Space in Recruiter Mode (`global.css` + `Layout.tsx`):** Use a sharp **2-column structured editorial brief layout** (`Quick Brief + Availability + Skills Stack + Live IST Telemetry` cleanly balanced beside links, education & experience), tight modular project rows with key architecture highlights, and a clean placeholder badge for `resume.pdf` until uploaded.
+- **Inspect & Verify Real Project Data Before Printing Claims:** Check `mahik504` repos (`AstroVerse`, `XplainAI`, `orchestra-workflow`, `limitless-claude`, `Code-Colors`) and local repos in `C:\Users\Asus\Projects\` (`XplainAI`, `OmniRoute`, etc.) for accurate verified stack, test counts, versions, and architecture facts (`AstroVerse` credits Shruti Srivastava & Taher Babat + distinguishes single-CPU latency from pending catalog benchmark; never fabricate percentages).
+
+======================================================================
+9. MANDATORY VERIFICATION BEFORE FINISHING
+======================================================================
+1. Run `npm run build` / TypeScript check with **zero errors**.
+2. Inspect rendered live pages in a headless browser / Playwright across `1440×900` AND `390×844` mobile (`index.html`, `#work`, `about.html`, `play.html`, Recruiter Mode, `how-i-built-this.html`, and case studies), capturing real screenshots of every updated panel, stamped `MISSION 007` ticket, footer full-width rover loop, flipped About sketchbook spreads, and Play `IDEAS` + likeness score + `SAVE PNG`!
+3. Confirm ZERO Elaine Yu mentions, ZERO white edge halos on transparent PNGs, ZERO diagram/caption collisions, ZERO console errors.
 ```
 
 ---
 
-## Step 3: How to Give This to Craft Anything Cleanly
-1. **Do NOT overwrite `C:\Users\Asus\Projects\mahi-portfolio` with Craft Anything's output!** Let Craft Anything keep working in `C:\craft_anything` (or a new Craft Anything workspace) so your `mahi-portfolio` repo stays clean for our serious Phase 0–8 build.
-2. Zip `C:\Users\Asus\Projects\mahi-portfolio` **WITHOUT** `node_modules/`, `.venv/`, `.git/`, or `reference/` (or just pass the GitHub link `https://github.com/mahik504/mahi-portfolio` + `portfolio2026-7-main.zip`!). Since `mahi-portfolio` is currently **private**, either temporarily give Craft Anything the zipped folder (`agent-docs/`, `mahi-docs/`, `portfolio-inputs/`) or let it read `C:\Users\Asus\Projects\mahi-portfolio` locally on your machine!
-3. When you're ready for the **real, Wall-of-Portfolios flagship build**, open a fresh Antigravity chat inside workspace **`C:\Users\Asus\Projects\mahi-portfolio`** with your filled `mahi-docs/INTAKE.md`, portrait photo, and `resume.pdf`, and we'll execute Phase 0 → Phase 8 cleanly step-by-step!
+## Step 3: Expected Target Likeness After Applying v3
+- Applying Step 2 cleanly upgrades every single surface where v2 fell short (`21–45%` -> target **`92%+` editorial alignment** while uniquely belonging to **Mahaveer Singh Gehlot (`Mahi`)**).
+- For final archival production inside `C:\Users\Asus\Projects\mahi-portfolio`, run Phase 0 → Phase 8 in a clean workspace session with Antigravity + Codex CLI once satisfied with these visuals and copy choices.
