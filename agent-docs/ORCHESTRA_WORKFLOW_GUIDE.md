@@ -1,6 +1,6 @@
-# ORCHESTRA_WORKFLOW_GUIDE.md — Orchestra 5.5.0 Capability Routing
+# ORCHESTRA_WORKFLOW_GUIDE.md — Orchestra 6.0.0 Capability Routing
 
-`AGENTS.md` is the contract. Orchestra 5.5.0 keeps the task disciplined by loading ONLY the exact skill set needed per phase (`C:\Users\Asus\.gemini\config\skills\`).
+`AGENTS.md` is the contract. Orchestra 6.0.0 keeps the task disciplined by loading ONLY the exact skill set needed per phase (`C:\Users\Asus\.gemini\config\skills\`).
 
 ## Orchestra Role Split
 - **ORCHESTRA** = Control plane (`docs/ROUTING.md`, `AGENTS.md`, `docs/TASKS.md`)
@@ -24,4 +24,4 @@
 
 ## Installed Skills Confirmed in `~/.gemini/config/skills/`
 All required Orchestra skills above (`ow-reference-forensics`, `ow-site-recon`, `taste-design`, `ow-golden-still`, `build-awwwards-quality-sites`, `ow-motion-engineering`, `gsap-core`, `gsap-timeline`, `gsap-scrolltrigger`, `gsap-performance`, `impeccable`, `unslop`, `ow-qa`, `ow-review-panel`, `humanizer`, `emil-design-eng`, `ow-ship-safe`) are ALREADY installed locally!
-- **CLI note:** System PATH currently has `orchestra` binary `3.1.0` (`C:\Users\Asus\go\bin\orchestra.exe`), while the `mahik504/orchestra-workflow` repository & installed Antigravity skills are `v5.5.0`. Follow the installed `v5.5.0` skill specs and `AGENTS.md` as authoritative.
+- **CLI note:** System PATH currently has `orchestra` binary `3.1.0` (`C:\Users\Asus\go\bin\orchestra.exe`), while the current `mahik504/orchestra-workflow` repository & contract pin are `6.0.0`. Follow the installed `6.0.0` skill specs and `AGENTS.md` as authoritative.

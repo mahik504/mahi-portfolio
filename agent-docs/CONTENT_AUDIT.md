@@ -46,10 +46,10 @@
 - **UNKNOWN:** Exact IIIT Pune hackathon name/year/award/team & Mahi's exact contribution (`[[TODO]]`).
 
 ### 03. Orchestra Workflow (`github.com/mahik504/orchestra-workflow`)
-- **OBSERVED:** Control plane `v5.5.0` (commit `f13f17e`) for Cursor, Claude Code, Antigravity, Codex, and `jcode`. Separates capabilities (skills/MCPs/plugins/libraries), executors (agents), memory (private brain), and registries (`registries/design-resource-graph.json`: 33 capabilities, 42 domains).
-- **OBSERVED Features:** `orchestra compile` deterministic keyword-length task classifier, 8-stage pipeline (`Discover -> Classify -> Research -> Synthesize -> Design System -> Human Gate -> Implement -> Visual QA -> Iterate`), honest `NOT_RUN` / `ABSENT` / `NOT_APPLICABLE` reporting, Go runtime (`go test -count=1 ./...`: README states 795 passed across 26 packages before/after edits), CI & Hygiene workflows.
-- **OBSERVED Limitation:** README explicitly notes *"The paired eval was not run. `compare.go` stays disabled. The claim stays none."* — a great example of engineering honesty!
-- **MEDIA GAP:** No real Orchestra UI screenshot in repo (`runtime/testdata/phase7-qa/desktop.png` is a coffee roastery test fixture, NOT Orchestra!). Needs a genuine CLI/doctor/compile capture or bespoke `#810036` orbital control-plane diagram.
+- **OBSERVED:** Control plane **`6.0.0`** (`VERSION` = `6.0.0`, historical releases back to `v5.5.0`/`v4.6.0` in git history) for Cursor, Claude Code, Antigravity, Codex, `jcode`, and the agents host. Separates capabilities (skills/MCPs/plugins/libraries), executors (agents), private brain (Obsidian vault + Karpathy wiki), and registries (README cites `290 resources, 114 skills, 42 routes`).
+- **OBSERVED Features:** `orchestra compile` deterministic task classification & routing, scoped capabilities (`L0-L4`), honest `NOT_RUN` / `ABSENT` / `NOT_APPLICABLE` verification discipline, host adapter generation.
+- **CAUTION:** Verify current `ARCHITECTURE.md` and command outputs in `v6.0.0` before publishing pipeline diagrams or benchmark counts; do not merge outdated `5.5.0` notes silently with `6.0.0`.
+- **MEDIA GAP:** Needs clean readable thumbnail diagram (max 5 high-level blocks) + full inspectable architecture view in the case study + real CLI output capture.
 
 ### 04. Limitless Claude (`github.com/mahik504/limitless-claude`)
 - **OBSERVED:** Autonomous multi-provider coding agent runtime `v8.5.0` (Node `>=22`, MIT) built over a local **OmniRoute** inference gateway (`http://127.0.0.1:20128`), providing priority routing combos, fallback cascading, 5-layer prompt engine, IDE/Claude Desktop 3p gateway integration, and `doctor` diagnostics.

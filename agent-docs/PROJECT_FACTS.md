@@ -27,15 +27,14 @@ Use this file when drafting copy in Phase 5. Every claim must cite a verified so
 - **Staged Verified Media (`portfolio-inputs/project-media/xplainai/`):** `01_hero_workspace_canvas.png`, `02_live_research_cockpit.png`, `03_3d_evidence_constellation.png`, `04_settings_and_models.png`, `02-2d-flow-dag.png`, `04-sources-dossier.png`.
 
 ## 3. Orchestra Workflow (`https://github.com/mahik504/orchestra-workflow`)
-- **Status:** Open-Source Agent Control Plane (`v5.5.0`, tag `v5.5.0` @ `f13f17e`)
+- **Status:** Open-Source Agent Control Plane (`v6.0.0` in `VERSION` & live `README.md`; historical tags back to `v4.6.0` anchored in git)
 - **Owner:** Mahaveer Singh Gehlot (`mahik504`) — *confirm solo authorship in `INTAKE.md`*
-- **Core Stack:** Go runtime (`runtime/`), deterministic task router (`orchestra compile`), `docs/ROUTING.md`, `registries/design-resource-graph.json`, multi-host adapters (Antigravity, Cursor, Claude Code, Codex, jcode)
+- **Core Stack:** Go runtime (`runtime/`), deterministic task router (`orchestra compile`), `docs/ROUTING.md`, registries (`290 resources, 114 skills, 42 routes` reported in README), multi-host adapters (Antigravity, Cursor, Claude Code, Codex, jcode, agents host), private Obsidian/Karpathy memory separation
 - **Verified Design (`README.md`, `ARCHITECTURE.md`):**
-  - Core separation: `ORCHESTRA = CONTROL PLANE | SKILLS/MCPs/PLUGINS/LIBS = CAPABILITIES | AGENTS = EXECUTORS | BRAIN = MEMORY | REGISTRY = RESOURCE KNOWLEDGE`.
-  - 8-stage pipeline with human golden-still gate before implementation.
+  - Core separation: `ORCHESTRA = CONTROL PLANE | SKILLS/MCPs/PLUGINS/LIBS = CAPABILITIES | AGENTS = EXECUTORS | BRAIN = PRIVATE VAULT | REGISTRY = RESOURCE KNOWLEDGE`.
   - Strict epistemic discipline: skipped checks print `NOT_RUN` / `ABSENT` / `NOT_APPLICABLE`, never `PASS`.
-- **Honest Limitation:** README explicitly states paired benchmark evaluation (`compare.go`) has not been run yet (`claim stays none`).
-- **Media Required:** Generate clean `#810036` architecture diagram of the 8-stage pipeline + record/capture real `orchestra doctor` / `orchestra classify` terminal output.
+- **Honest Limitation:** Check live `VERSION`, `ARCHITECTURE.md`, and real command outputs before publishing internal telemetry; never fabricate paired-eval wins without measured data.
+- **Media Required:** Clean high-contrast `#810036`/`#F6E9EE` simplified thumbnail cover + full inspectable diagram inside case study + redacted real `orchestra` CLI capture.
 
 ## 4. Limitless Claude (`https://github.com/mahik504/limitless-claude`)
 - **Status:** Active CLI & Routing Runtime (`v8.5.0`, `MIT`)

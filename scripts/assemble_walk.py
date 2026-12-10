@@ -24,6 +24,11 @@ def main() -> int:
     parser.add_argument("--fps", type=float, default=8.5, help="Frames per second (default: 8.5).")
     parser.add_argument("--width", type=int, default=800, help="Canvas width (default: 800).")
     parser.add_argument("--height", type=int, default=600, help="Canvas height (default: 600).")
+    parser.add_argument(
+        "--preserve-registration",
+        action="store_true",
+        help="Scale all frames with one uniform factor instead of per-frame cropping/scaling so torso height never jumps.",
+    )
     args = parser.parse_args()
 
     frame_paths = sorted(p for p in args.input_dir.glob("*.png"))
@@ -32,14 +37,26 @@ def main() -> int:
         return 2
 
     duration_ms = max(40, int(round(1000.0 / args.fps)))
+    raw_images = [Image.open(p).convert("RGBA") for p in frame_paths]
+    max_w = max(im.width for im in raw_images)
+    max_h = max(im.height for im in raw_images)
+    shared_scale = min(args.width / max_w, args.height / max_h, 1.0) if (max_w > args.width or max_h > args.height) else min(args.width / max_w, args.height / max_h)
+
     frames: list[Image.Image] = []
-    for p in frame_paths:
-        im = Image.open(p).convert("RGBA")
-        im.thumbnail((args.width, args.height), Image.Resampling.LANCZOS)
-        canvas = Image.new("RGBA", (args.width, args.height), (0, 0, 0, 0))
-        x = (args.width - im.width) // 2
-        y = args.height - im.height  # bottom-align feet baseline
-        canvas.paste(im, (x, y), im)
+    for im in raw_images:
+        if args.preserve_registration:
+            new_size = (max(1, int(round(im.width * shared_scale))), max(1, int(round(im.height * shared_scale))))
+            scaled = im.resize(new_size, Image.Resampling.LANCZOS)
+            canvas = Image.new("RGBA", (args.width, args.height), (0, 0, 0, 0))
+            x = (args.width - scaled.width) // 2
+            y = args.height - scaled.height
+            canvas.paste(scaled, (x, y), scaled)
+        else:
+            im.thumbnail((args.width, args.height), Image.Resampling.LANCZOS)
+            canvas = Image.new("RGBA", (args.width, args.height), (0, 0, 0, 0))
+            x = (args.width - im.width) // 2
+            y = args.height - im.height  # bottom-align feet baseline
+            canvas.paste(im, (x, y), im)
         frames.append(canvas)
 
     args.out_webp.parent.mkdir(parents=True, exist_ok=True)

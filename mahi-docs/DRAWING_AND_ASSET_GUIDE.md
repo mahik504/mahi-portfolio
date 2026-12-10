@@ -46,8 +46,8 @@ Minimalist whimsical hand-drawn Procreate-style editorial ink doodle, bold pure 
 Simple charming editorial doodle character sheet of the young Indian man from the attached photo (messy wavy textured dark hair drawn as a SOLID pure black filled silhouette, friendly confident minimal face without glasses, clean open-collar overshirt / streetwear jacket and relaxed trousers). Show 4 simple whimsical full-body poses matching Procreate flat-ink doodle aesthetics on pure #FFFFFF: (1) cute round chest-up profile avatar, (2) rear back-facing standing view looking out at a launch bay, (3) relaxed seated pose sketching in a field notebook, (4) playful chin-resting peeking doodle over a paper edge. Zero realistic hatching on skin, bold clean ink lines only.
 ```
 
-### Step 2: 5-Frame Walk Cycle (`explorer-walking.webp` — `800×600`, <= 60KB)
-- **Fix over v2:** All 5 frames MUST share an exact fixed head-top height, hip center X/Y, and foot ground-line so the walk NEVER jitters or snaps limbs! Solid `#810036` hair fill + solid `#FFFFFF` body silhouette against dark `#810036` sidebar (`assemble_walk.py`).
+### Step 2: 8-Frame Seamless Walk Cycle (`explorer-walking.webp` — `800×600`, <= 60KB + Static Fallback)
+- **Fix over v2:** Request **8 sequential aligned poses** (`left contact, down, passing, up, right contact, down, passing, up`) in fixed registered frames — do NOT auto-crop each frame to a different scale (`assemble_walk.py --preserve-registration`). Solid `#810036` hair fill + opaque `#FFFFFF` interior (`tint_lineart.py --opaque-interior`)! Keep a static fallback so `prefers-reduced-motion` never animates.
 - **Prompt:**
 ```text
 [PREPEND MASTER STYLE PROMPT PREFIX]
@@ -86,16 +86,19 @@ Seamless tileable horizontal space & observatory panorama strip (6:1 ratio): ric
 
 ---
 
-## 5. One-Command Ink & Alpha Pipeline
-Once you place clean black-on-white drawings inside `portfolio-inputs/illustrations/<category>/`:
+## 5. 5-Layer Art Contract & Safe Ink Pipeline
+Maintain **5 conceptual master layers** for complex scenes (`INK`, `FILL`, `CUTOUT`, `SHADOW`, `ANNOTATIONS`):
+- **`scripts/tint_lineart.py` Warning:** Default luminance-to-alpha removes *all* white pixels (both exterior canvas and interior white clothing/walls). Pass **`--opaque-interior`** for closed characters/shuttles/gantry columns so enclosed white fills stay solid `#FFFFFF` behind `#810036` strokes while the outside turns transparent! Or paint your `FILL` mask cleanly in Krita behind tinted `INK`. Always keep `CUTOUT` panes (Observation Bay windows, Platform sky corridor) explicitly transparent.
 ```powershell
-# Convert a single black-on-white drawing into transparent #810036 ink PNG:
-py -3 scripts/tint_lineart.py --input portfolio-inputs/illustrations/hero-platform/raw.png --output portfolio-inputs/illustrations/hero-platform/observatory-platform-bg.png --ink "#810036"
+# Tint isolated linework + automatically keep enclosed white body/wall fills opaque #FFFFFF:
+.\.venv\Scripts\python.exe scripts/tint_lineart.py --input portfolio-inputs/illustrations/character-sheet/raw.png --output portfolio-inputs/illustrations/character-sheet/explorer-standing.png --ink "#810036" --opaque-interior
 
-# Convert white-ink footer art (#FFFFFF) for the #560024 dark burgundy footer:
-py -3 scripts/tint_lineart.py --input portfolio-inputs/illustrations/footer-and-404/footer-raw.png --output portfolio-inputs/illustrations/footer-and-404/footer-observatory.png --ink "#FFFFFF"
+# Tint footer white-ink parts (#FFFFFF) for #560024 dark burgundy:
+.\.venv\Scripts\python.exe scripts/tint_lineart.py --input portfolio-inputs/illustrations/footer-and-404/footer-raw.png --output portfolio-inputs/illustrations/footer-and-404/footer-observatory.png --ink "#FFFFFF"
 
-# Verify pixel sizes & alpha channels across everything staged:
+# Assemble uniform-scale walk cycle without frame height jitter:
+.\.venv\Scripts\python.exe scripts/assemble_walk.py --input-dir portfolio-inputs/illustrations/sidebar-walk --out-webp public/assets/character/explorer-walking.webp --preserve-registration
+
+# Verify pixel sizes & alpha channels:
 npm run assets:inspect portfolio-inputs
 ```
-*(Note: Keep opaque interior `#FFFFFF` fills inside foreground silhouettes like `explorer-walking`, `observatory-platform-bg` pillars, and `observation-bay-bg` walls by painting a solid `#FFFFFF` layer behind the `#810036` linework in Krita—otherwise dark background layers show right through transparent lines!)*
